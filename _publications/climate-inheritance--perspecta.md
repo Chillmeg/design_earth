@@ -1,10 +1,13 @@
 ---
-title: "Climate Inheritance"
-hidden: true  # not in the menu: empty page (it was empty on the old site too); the URL still works
+title: "Climate Inheritance | Perspecta"
 permalink: /publications/climate-inheritance--perspecta/
-year:  # unknown - please fill in
-layout: slideshow
-in_grid: false  # listed in the nav only, no tile on the grid page
-images: []  # empty page on the old site
+year: 2022
+thumbnail: thumb.jpg
+images:
+  - file: 01.jpg
+    width: 374
+    height: 500
 ---
-
+<strong>Climate Inheritance</strong><br>
+*Perspecta* #54: Atopia (2022): 38–43.<br>
+Rania Ghosn & El Hadi Jazairy

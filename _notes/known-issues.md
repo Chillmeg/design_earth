@@ -5,7 +5,6 @@ To go over in detail later. Each one is also broken on the old design-earth.org.
 | Page | Problem | Possible fix |
 |---|---|---|
 | `/projects/hassi-messaoud-oil-urbanism/` | Empty page (no image, no text), listed in the nav only | Add content or remove it |
-| `/publications/climate-inheritance--perspecta/` | Empty page, listed in the nav only | Add content or remove it |
 | various | `year:` values were guessed from the text and are marked "please check" | Review |
 
 ## Differences between the new site and the old one (on purpose)

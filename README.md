@@ -21,8 +21,7 @@ Every project, exhibition, publication and animation is one Markdown file plus o
 | `assets/images/<section>/<file-name>/` | Images for each page. The folder name is the `.md` file name without `.md` |
 | `_data/order.yml` | Order of items in each section (menu and grid) |
 | `_data/sections.yml` | The left menu: MAIN, PROJECT, PUBLISH, EXHIBIT, ANIMATE |
-| `_data/essays.yml` | ESSAYS list on the PUBLISH page |
-| `files/download/` | Essay PDFs linked from `essays.yml` |
+| `files/download/` | Essay PDFs, linked from the essay pages in `_publications/` |
 | `index.md` | MAIN page (About text and headshot) |
 | `projects.md`, `exhibitions.md`, `publications.md`, `animations.md` | Grid pages for each section (headings only) |
 | `search.html`, `search.json` | Built-in search at `/search/` |
@@ -170,7 +169,11 @@ Edit `index.md` (the text below the second `---`). The headshot is `assets/image
 
 ### Add an essay
 
-Put the PDF in `files/download/`, then copy an entry in `_data/essays.yml`. Check the PDF first (stamps, whole issues, file size).
+Every essay is a PUBLISH page with its cover, like the journals. Copy an essay file such as `_publications/design-earth-interview--pool.md` and change the title, year, citation and PDF name.
+
+1. Put the PDF in `files/download/` (name it `DE_<year>_<Title>_<Journal>.pdf`). Check it first (stamps, whole issues, file size). In the `[Download](...)` link, write spaces as `%20`.
+2. Put the cover in `assets/images/publications/<file-name>/` as `01.jpg` (about 800px high) and `thumb.jpg` (the grid tile, 460×600). Set `width`/`height` to the size of `01.jpg`.
+3. Add `<file-name>` to the `publications:` list in `_data/order.yml`, with the essays of the same year.
 
 ### Hide or remove a page
 

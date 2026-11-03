@@ -2,6 +2,35 @@
 
 Newest first. One entry per round of changes. The details for each page are in `missing-assets.md`.
 
+## 2026-11-03: ESSAYS as cover tiles, two new 2026 pieces
+
+**Source:** Rania's email of 2026-11-03 (pasted in the session): make the essays consistent, using the cover tiles rather than the text list ("the old version ... was perhaps more visually appealing"). Her `update_rania/Essays_Covers.zip` (14 covers) and two new PDFs with their covers (`16595866-….jpg` = POOL, `71e96103-….jpg` = La Biennale di Venezia).
+
+| Change | Files |
+|---|---|
+| **One format for all essays:** the text list is gone. Each essay that was a line is now a PUBLISH page with its cover, the citation and a Download link, like the older journal tiles. Everything after BOOKS is under one ESSAYS heading | `_publications/*.md` (16 new), `publications.md`, `_layouts/section.html`; `_data/essays.yml` and `_includes/essays.html` removed |
+| **New:** "Design Earth Interview," *POOL 11: Laminar* (UCLA AUD, Spring 2026), 30–37. Citation from the dossier | `_publications/design-earth-interview--pool.md`, `files/download/DE_2026_Design Earth Interview_POOL 11.pdf` |
+| **New:** "The Planet After Geoengineering," *La Biennale di Venezia* magazine 2/26: *Emisferi / Hemispheres*, 152–157. Words by Valentina Campana, images by DESIGN EARTH (the dossier lists it as Press) | `_publications/the-planet-after-geoengineering--la-biennale-di-venezia.md`, `files/download/DE_2026_The Planet After Geoengineering_La Biennale di Venezia 2-26.pdf` |
+| **Climate Inheritance \| Perspecta** is shown again, now with the Perspecta 54 cover and the dossier citation (*Perspecta* #54: Atopia (2022): 38–43). No Download link yet | `_publications/climate-inheritance--perspecta.md` |
+| Order: the two new pieces first, Deem after Perspecta 56. The other essays keep their places | `_data/order.yml` |
+| README: "Add an essay" now describes the page + cover steps | `README.md` |
+
+### Choices made without explicit instruction (Rania can change any of them)
+
+- Clicking a tile opens the essay's page (cover, citation, Download), as for the older essays, not the PDF directly.
+- Cover mockups cropped to the cover: LA+ 23 (dark background) and La Biennale (white background, shadow).
+- Covers that are much taller or wider than the 230×300 tile are shown whole on a white tile instead of being cut: LA+, Building Metabolism, Pedagogical Experiments. Quaderns is cut at the bottom so its title stays.
+- **Cosmograph:** no cover was sent. The tile is the front of the booklet (page 1 of the PDF), on the booklet's yellow.
+- The essays are now also in the PUBLISH menu list, like every other tile.
+- Page ranges for the two new pieces were counted from the spreads: POOL 30–37 (30 and 36 are printed), Biennale 152–157 (only 152–153 are printed).
+
+### Still open
+
+- [ ] **Perspecta 54 PDF.** `files/dropbox/publications/climate-inheritance--perspecta/2021_Climate Cautionary Tale_Perspecta.pdf` (17 pages, 15.7 MB) may be it, but the dossier gives 6 pages (38–43). Ask Rania.
+- [ ] **Years on two cover files** differ from the citations: `2023_Reimagining Museums` (citation 2021) and `2023_Urbanisation of the Sea` (citation 2020). The citations were kept.
+- [ ] Check the Biennale page range (152–157).
+- [ ] Rania: a tutorial on adding work, in November. Leaving GoDaddy (moving the domain registration) is a separate step: check the MX/email records first.
+
 ## 2026-10-08: El Hadi's feedback (fine tuning)
 
 **Source:** El Hadi's email (pasted in the session), plus two screenshots of the preview in `update_rania/` (Whale Song and The Way of the Dinosaurs). They show a bold title, missing "1 of N" line and little text on Whale Song, and a soft image and bold item list on Dinosaurs.
