@@ -2,6 +2,18 @@
 
 Newest first. One entry per round of changes. The details for each page are in `missing-assets.md`.
 
+## 2026-11-07: Volcano Dreams installation photos
+
+**Source:** El Hadi's `update_el_hadi/volcanoDreamExhibit1–5.jpg` (5 photos of the ETH installation; originals copied to `files/dropbox/exhibitions/volcano-dreams--eth-zuerich/`, logged in `_MOVES.csv`).
+
+| Change | Files |
+|---|---|
+| EXHIBIT / Volcano Dreams: 5 photos added after the existing cover (slides 2–6, in El Hadi's numbering). Exported at 2×. The three portrait photos (1, 2, 4) were cropped to squares (portraits are not shown in the slideshow); the two landscapes (3, 5) were cropped from 4:3 to 3:2 | `_exhibitions/volcano-dreams--eth-zuerich.md`, `assets/images/exhibitions/volcano-dreams--eth-zuerich/02–06.jpg` |
+
+### Still open
+
+- [ ] Five photos were in the folder, but the request said four. Photo 5 (slide 6) is close to the existing cover. Drop it if it is the extra one.
+
 ## 2026-11-03: ESSAYS as cover tiles, two new 2026 pieces
 
 **Source:** Rania's email of 2026-11-03 (pasted in the session): make the essays consistent, using the cover tiles rather than the text list ("the old version ... was perhaps more visually appealing"). Her `update_rania/Essays_Covers.zip` (14 covers) and two new PDFs with their covers (`16595866-….jpg` = POOL, `71e96103-….jpg` = La Biennale di Venezia).
