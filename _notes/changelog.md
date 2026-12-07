@@ -2,6 +2,25 @@
 
 Newest first. One entry per round of changes. The details for each page are in `missing-assets.md`.
 
+## 2026-12-06: Installation photos for Venice, NTU and Motores del Clima
+
+**Source:** El Hadi's email of 2026-12-06 (16 attachments): "Please add the following images to the EXHIBIT section: Motores Del Clima, NTU, Venice." The email did not say which photo goes where, so each was matched by what it shows. Originals saved as `update_el_hadi/2026-12-06/elhadi-2026-12-06-01…16.jpg` and copied to `files/dropbox/exhibitions/<slug>/` (logged in `_MOVES.csv`).
+
+| Change | Files |
+|---|---|
+| EXHIBIT / A World Previous to Ours (Venice): 13 photos (attachments 1–12 and 16: the yellow cavities, the tooth models, the Stirling pavilion interior) added after the existing images as `05`–`17` | `_exhibitions/a-world-previous-to-ours--venice-architecture-biennale.md`, `assets/images/exhibitions/a-world-previous-to-ours--venice-architecture-biennale/05–17.jpg` |
+| EXHIBIT / Speculative Fiction for the Climate (NTU): 2 photos (13: visitor at the drawings, 14: title wall) added as `06`, `07` | `_exhibitions/speculative-fiction-for-the-climate--ntu-cca-singapore.md`, `…/06–07.jpg` |
+| EXHIBIT / The Planet After Geoengineering (Laboral, *Motores del Clima*): 1 photo (15: ceramics table with the projection) added as `03` | `_exhibitions/the-planet-after-geoengineering--laboral-centro-de-arte.md`, `…/03.jpg` |
+
+- Exported at 2×. Landscapes (4:3) centre-cropped to 3:2. Portraits cropped to squares (portraits are not shown in the slideshow): centred, except Motores, which was moved down so the whole table is in the frame.
+- Covers and tiles (`thumb.jpg`) are unchanged.
+
+### Still open
+
+- [ ] **NTU dates:** the title wall in photo 14 reads "28 April – 13 June 2025"; the page says "April 28 – August 15, 2025". The wall also shows ADM Gallery as a co-organiser. Check which is right.
+- [ ] **Venice:** several new photos show the same object (the White House cavity is in 3 photos; the dioramas wall is in 3). Drop some if the slideshow feels repetitive.
+- [ ] Photo credits for the new photos (none given).
+
 ## 2026-11-07: Volcano Dreams installation photos
 
 **Source:** El Hadi's `update_el_hadi/volcanoDreamExhibit1–5.jpg` (5 photos of the ETH installation; originals copied to `files/dropbox/exhibitions/volcano-dreams--eth-zuerich/`, logged in `_MOVES.csv`).
