@@ -2,6 +2,21 @@
 
 Newest first. One entry per round of changes. The details for each page are in `missing-assets.md`.
 
+## 2026-12-08: New EXHIBIT page, Cosmorama | SFMOMA
+
+**Source:** El Hadi's email of 2026-12-08: "SFMOMA needs to be added to the EXHIBIT section", with 2 photos. The details are from the dossier (`3_RESEARCH AND CREATIVE PRACTICE_VOLUME 3.idml`, Cosmorama project data). His photos are the official `SFMOMA-Far_Out-0215` and `-0093`, which were already in the old Dropbox (`_trash/not-in-outline/2018_Cosmorama/2019_SFMoMA/`).
+
+| Change | Files |
+|---|---|
+| **New page** `/exhibitions/cosmorama--sfmoma/`: *Far Out: Suits, Habs and Labs for Outer Space*, SFMOMA, July 20, 2019 – January 20, 2020. Team, details and text as on the Wrightwood 659 Cosmorama page (the same as in the dossier). Links to the Cosmorama project | `_exhibitions/cosmorama--sfmoma.md` |
+| Images: El Hadi's 2 photos (1000 px originals, kept at their own size), then the landscape phone photo of the backlit wall from the old Dropbox (chosen by Qilmeg), cropped to 3:2 at 2×. Tile = centre crop of the cover | `assets/images/exhibitions/cosmorama--sfmoma/01–03.jpg`, `thumb.jpg` |
+| Order: just before Cosmorama \| Wrightwood 659 (Feb–Apr 2019), since SFMOMA opened later in 2019 | `_data/order.yml` |
+
+### Still open
+
+- [ ] **Curator name:** the dossier says "Joseph Baker". The page says **Joseph Becker**, SFMOMA's curator of architecture and design, assumed to be a typo in the dossier. Check.
+- [ ] Photo credit for the official SFMOMA photos (none given).
+
 ## 2026-12-06: Installation photos for Venice, NTU and Motores del Clima
 
 **Source:** El Hadi's email of 2026-12-06 (16 attachments): "Please add the following images to the EXHIBIT section: Motores Del Clima, NTU, Venice." The email did not say which photo goes where, so each was matched by what it shows. Originals saved as `update_el_hadi/2026-12-06/elhadi-2026-12-06-01…16.jpg` and copied to `files/dropbox/exhibitions/<slug>/` (logged in `_MOVES.csv`).
