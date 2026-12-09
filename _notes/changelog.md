@@ -2,6 +2,33 @@
 
 Newest first. One entry per round of changes. The details for each page are in `missing-assets.md`.
 
+## 2026-12-09: Mountain Sámi OreBerg, four EXHIBIT pages, photos for nine more
+
+**Source:** El Hadi and Rania's email of 2026-12-09, with two Dropbox links (downloaded with Qilmeg's OK): the dossier PDF `3_EJ_Volume-III_Research-Creative-Practice.pdf` and the folder `ADD WEBSITE.zip` (43 photos in 14 venue folders). Both are in `update_el_hadi/2026-12-09/`. The originals used are copied to `files/dropbox/<section>/<slug>/` (logged in `_MOVES.csv`). Details are from the dossier unless noted.
+
+| Change | Files |
+|---|---|
+| **New PROJECT** Mountain Sámi OreBerg (Kiruna Forever, ArkDes, 2020). Team, text and "Drawing, 1 x 2 m" from the dossier (1.15). The only image is the tall 1:2 drawing, so slides 1–2 are square crops of its top and bottom (Qilmeg's choice); the whole drawing is listed as `03.jpg` but hidden, as vertical images are | `_projects/mountain-sami-oreberg.md`, `assets/images/projects/mountain-sami-oreberg/` |
+| **New EXHIBIT** Mountain Sámi OreBerg \| ArkDes: 4 photos from `arkdes/`. **Dates from the Kiruna Forever catalogue** (24 April 2020 – 7 February 2021); the dossier's "April 2024 – August 31, 2020" is a typo | `_exhibitions/mountain-sami-oreberg--arkdes.md` |
+| **New EXHIBIT** Cosmorama \| Matadero Madrid: *Twelve Cautionary Urban Tales*, Oct 30 – Nov 30, 2021, cur. Ethel Baraona Pohl and César Reyes. 2 photos (MAS Context). Text as on the other Cosmorama exhibits | `_exhibitions/cosmorama--matadero-madrid.md` |
+| **New EXHIBIT** Act as if Our House Is on Fire \| Sam Fox School: *Decoys and Depictions: Images of the Digital*, Oct 4 – Nov 16, 2019, cur. Constance Vale. 3 photos. Text as on the UC Denver page | `_exhibitions/act-as-if-our-house-is-on-fire--sam-fox-school.md` |
+| **MoMA is now published** (Qilmeg's choice). MoMA's official 2019 photo, which needed their caption, is replaced by El Hadi's 3 photos and 2 gallery views from `moma/`; the official photo is kept, unused, in `files/dropbox/exhibitions/after-oil--museum-of-modern-art/`. Italic line now "216: Systems, Collection 1970s–Present"; curators now Paola Antonelli, Anna Burckhardt and Maya Ellerkmann | `_exhibitions/after-oil--museum-of-modern-art.md` |
+| Pacific Aquarium \| Milano Triennale already existed; 3 photos added | |
+| Photos added to existing pages: MUDAC 3 (credit "Photos 2–4: © Etienne Malapert" added), Onassis Stegi 1, Tallinn 2, Venice 2021 1, V&amp;A 2, Shenzhen 2, Le Lieu Unique 3 | `_exhibitions/*.md` |
+| Order: the project before Act as if; ArkDes before UC Denver; Sam Fox before Flag the Earth (Cornell); Matadero before Bauhaus Dessau | `_data/order.yml` |
+
+- **Skipped as duplicates:** 2 of the 3 Venice 2021 photos and MoMA's official photo (already on the pages).
+- **Skipped by choice:** the 3 Julia drawing images in `le lieu unique/` (two details and the strip). They belong to the project page, which already has the drawing.
+- Exported at 2× where the original allows. Landscapes centre-cropped to 3:2, portraits cropped to squares. Small originals (MoMA gallery views 588 px, Matadero 836 px, Decoys 960 px) kept at their own size.
+
+### Still open
+
+- [ ] **Handwerker Gallery** (4 photos: *Of Oil and Ice*, *Ambiguous Territory*) and **CCC Cloud Culture City** (1 board) have no EXHIBIT page to go into. Ask El Hadi: new page for Handwerker (name, year, curators)? CCC board on the project page?
+- [ ] **Spelling:** "Mountain Sámi OreBerg" as in the dossier text; El Hadi wrote "Mountain Sami Oreberg".
+- [ ] **MoMA year:** El Hadi wrote "2024"; the page keeps the opening year (2022), as other pages do.
+- [ ] **Matadero curators:** the dossier says Ethel Baraona Pohl and César Reyes, but the photos are from MAS Context. Check.
+- [ ] Photo credits for ArkDes (one file name says Johan Dehlin), Matadero, Decoys, MoMA gallery views.
+
 ## 2026-12-08: New EXHIBIT page, Cosmorama | SFMOMA
 
 **Source:** El Hadi's email of 2026-12-08: "SFMOMA needs to be added to the EXHIBIT section", with 2 photos. The details are from the dossier (`3_RESEARCH AND CREATIVE PRACTICE_VOLUME 3.idml`, Cosmorama project data). His photos are the official `SFMOMA-Far_Out-0215` and `-0093`, which were already in the old Dropbox (`_trash/not-in-outline/2018_Cosmorama/2019_SFMoMA/`).

@@ -32,6 +32,9 @@ images:
   - file: 03.jpg
     width: 800
     height: 532
+  - file: 04.jpg  # El Hadi 2026-12-09: 188745683_10159209257162486_966697802961577068_n.j
+    width: 567
+    height: 567
 ---
 In the midst of a climate crisis, DESIGN EARTH thinks with and against technologies that counteract the effects of anthropogenic climate change by deliberately intervening in Earth systems. The Planet After Geoengineering portrays Earth following the deployment of five such technologies in a series of speculative fictions—Petrified Carbon, Arctic Albedo, Sky River, Sulfur Storm, and Dust Cloud—all while situating such promisory visions within a genealogy of climate-control projects from 19th-century rainmaking machines and volcanic eruptions to Cold War military plans.
 

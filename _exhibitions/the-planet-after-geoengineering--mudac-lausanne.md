@@ -16,11 +16,22 @@ venue_details: "MUDAC, Lausanne, Switzerland"
 on_view: "September 7, 2023 – February 4, 2024"
 # Curator(s), one line each
 curators: "Jolanthe Kugler & Scott Longfellow"
+# after the details: photo credits, advisors, links (blank line = new paragraph)
+credits: "Photos 2–4: © Etienne Malapert"
 # file names of the project pages: adds "Click for more information about the ... project."
 projects:
   - the-planet-after-geoengineering
 images:
   - file: 01.jpg
+    width: 800
+    height: 533
+  - file: 02.jpg  # El Hadi 2026-12-09: MUDAC_Space_is_the_place_(c)_Etienne_Malapert_2023
+    width: 800
+    height: 533
+  - file: 03.jpg  # El Hadi 2026-12-09: MUDAC_Space_is_the_place_(c)_Etienne_Malapert_2023
+    width: 800
+    height: 533
+  - file: 04.jpg  # El Hadi 2026-12-09: MUDAC_Space_is_the_place_(c)_Etienne_Malapert_2023
     width: 800
     height: 533
 ---

@@ -28,6 +28,12 @@ images:
   - file: 01.jpg
     width: 800
     height: 533
+  - file: 03.jpg  # El Hadi 2026-12-09: P.PATTAKOS-7473.jpg
+    width: 800
+    height: 533
+  - file: 04.jpg  # El Hadi 2026-12-09: P.PATTAKOS-7851.jpg
+    width: 800
+    height: 533
 ---
 The Plantionocene is a paradox of plenty. The bountiful abundance of industrial agriculture has both destroyed landscapes and ecologies and decreased access to sufficient, affordable and nutritious food. In the United States, more than 40 million people struggle to feed themselves, unevenly impacting population along class, gender, race, and ethnic lines. East Boston is one such microcosm of food insecurity and environmental injustice. A food desert and a historical immigration entry point, the neighborhood is a compost of infrastructural projects—landfills, highways, tunnels, and the airport—with compounded environmental and climatic externalities. The project “Sowing Worlds” emerges from and composes with such urgent trouble to cultivate hospitable refugia among inherited ruins.
 

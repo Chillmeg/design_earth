@@ -25,6 +25,15 @@ images:
   - file: 01.jpg
     width: 800
     height: 444
+  - file: 02.jpg  # El Hadi 2026-12-09: 1.jpg
+    width: 800
+    height: 533
+  - file: 03.jpg  # El Hadi 2026-12-09: 55488027_10157049138207486_7151951748565827584_n.j
+    width: 800
+    height: 533
+  - file: 04.jpg  # El Hadi 2026-12-09: 55533164_10157049138227486_2036479861752594432_n.j
+    width: 567
+    height: 567
 ---
 Julia, the Submerged Volcano responds to current questions about humanity’s relationship to the Earth by speculating on the geography of a Mediterranean submerged volcano. Beneath the shimmering waters of the Tyrrhenian sea, and at about 7m below sea level, lays Julia (also Graham Island or Ferdinandea), one of the largest submarine volcanic edifice of Europe. In the South of Sicily, Julia last appeared in 1831 after a volcanic eruption. An international dispute over its sovereignty started and remained unresolved when the island eroded and vanished a year later.
 

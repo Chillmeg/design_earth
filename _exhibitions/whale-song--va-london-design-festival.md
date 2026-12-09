@@ -32,5 +32,11 @@ images:
   - file: 04.jpg
     width: 800
     height: 537
+  - file: 05.jpg  # El Hadi 2026-12-09: LDF-IP1-002.jpg
+    width: 800
+    height: 533
+  - file: 06.jpg  # El Hadi 2026-12-09: 305999232_10160074940002486_6340347177844888172_n.
+    width: 567
+    height: 567
 ---
 Whale Song is a DESIGN EARTH fable that casts the skeleton of Hope, the stranded blue whale, as it is assembled in the Natural History Museum in London. Hope replaced Dippy the Diplodocus, who had replaced George the African elephant: a line of mascots burdened to keep the museum relevant. The fable follows the whale's bones as they are disarticulated, mixed with polymer replicas and carbon-fibre joints, and strung up to iron trusses with steel cables, and traces the museum back to the Great Exhibition of the Works of Industry of All Nations, which financed the purchase of its land. Revolted by the symbol she was cast to become, Hope takes a great fall in a demand for climate action. Landing on Dippy, the bones break apart and are rebuilt, as inaccurately as the Crystal Palace Dinosaurs, into a multi-species skeleton that swallows the Crystal Palace and serves a final meal to the museum's fossil-fuel benefactors. Water floods, the museum gates open, and Hope breaks free.
